@@ -1,0 +1,63 @@
+# Personas
+
+## Doctors
+
+### Inpatient Interactions
+- ordering imaging
+- medication
+- labs
+- scheduling and recording outcomes from proceedures
+- discharging
+- reviewing history
+
+### Outpatient Interactions
+- reviewing your history
+- recording an exam
+- admitting someone
+- scheduling and access to viewing schedules
+
+## Nurse
+- reviewing history
+- entering charts
+- needs visibilty into medications, imaging, labs ordered
+
+## Medical Records Officer
+- backend administration of all the object types
+- scanning paper records
+- compliance
+- storage/retreive records
+
+## Patient Intake
+- admit patients
+- schedule patients to a bed
+- scheduling future appointments
+
+## Business Office
+- billing/invoicing & receiving payment
+- verifying approval of labs, proceedures, imaging, meds
+- functions related inpatient/outpatient account process
+- interactions with country specific insurance processing (exporting of records)
+
+## Lab Technician
+- gets labs (queue of work)
+- fulfills labs
+
+## Imaging Technician
+- take pictures (queue of work)
+- attach them to patient records
+
+## Medication Distribution (Pharmacist)
+- recieve physician meds orders (queue of work)
+- distribute meds
+
+## Hospital Administrator
+- reporting capabilities (an overview of everything)
+
+## Inventory Manager
+- needs to track all inventory (consumables and hard assets)
+
+## IT Contractor (software admin)
+- needs to be able to install and admin the software
+
+## CURE HQ executive
+- needs to view hospital dashboard
