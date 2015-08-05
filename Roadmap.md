@@ -1,3 +1,4 @@
+## Label: Roadmap
 As of this moment, we're using a label, appropriately titled as "Roadmap", to track roadmap items. So what, you may ask, qualifies something as a roadmap issue.
 
 1. It's a submitted, vetted issue that core contributors have determined is something the project should pursue when resources are available.
@@ -6,5 +7,5 @@ As of this moment, we're using a label, appropriately titled as "Roadmap", to tr
 
 That being said, here's the Roadmap <https://github.com/HospitalRun/hospitalrun-frontend/labels/Roadmap>
 
-## Needs Requirements
+## Label: Needs Requirements
 Prior to an issue getting the Roadmap label, a presumably good idea that needs to be flushed out further will often receive the "Needs Requirements" label. This same label can be used while an issue is being worked to indicate the need for outside product management support. These issues should be reviewed by project contributors focused on product management and with access to the sort customer interaction that would allow him or her to make an informed and useful decision. 
