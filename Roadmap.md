@@ -8,7 +8,7 @@ As of this moment, we're using a label, appropriately titled "Help Wanted", to t
 
 That being said, here's the Roadmap <https://github.com/HospitalRun/hospitalrun-frontend/labels/Help%20Wanted>
 
-Note: thanks to <https://twitter.com/tomdale Tom Dale> and the Emberjs project for the clever notion of the Help Wanted label.
+Note: among the many things for which we're indebted to the Ember <https://twitter.com/emberjs> is the clever notion of the Help Wanted label (<https://github.com/emberjs/guides/labels/help%20wanted>).
 
 ## Label: Needs Requirements
 Prior to an issue getting the Roadmap label, a presumably good idea that needs to be flushed out further will often receive the "Needs Requirements" label. This same label can be used while an issue is being worked to indicate the need for outside product management support. These issues should be reviewed by project contributors focused on product management and with access to the sort customer interaction that would allow him or her to make an informed and useful decision. 
