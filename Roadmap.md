@@ -1,5 +1,5 @@
 ## Label: Help Wanted
-As of this moment, we're using a label, appropriately titled as "Help Wanted", to track roadmap items. So what, you may ask, qualifies something as a roadmap issue.
+As of this moment, we're using a label, appropriately titled "Help Wanted", to track roadmap items. So what, you may ask, qualifies something as a roadmap issue.
 
 1. It's a submitted, vetted issue that core contributors have determined is something the project should pursue when resources are available.
 2. It is NOT being actively or eminently worked on, and thus is a great way to get a sense of how one might contribute to the project.
