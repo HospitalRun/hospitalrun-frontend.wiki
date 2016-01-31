@@ -20,13 +20,13 @@ For the record, this document doesn't qualify as a persona description. No one t
 ## Nurse
 - reviewing history
 - entering charts
-- needs visibilty into medications, imaging, labs ordered
+- needs visibility into medications, imaging, labs ordered
 
 ## Medical Records Officer
 - backend administration of all the object types
 - scanning paper records
 - compliance
-- storage/retreive records
+- storage/retrieve records
 
 ## Patient Intake
 - admit patients
@@ -35,7 +35,7 @@ For the record, this document doesn't qualify as a persona description. No one t
 
 ## Business Office
 - billing/invoicing & receiving payment
-- verifying approval of labs, proceedures, imaging, meds
+- verifying approval of labs, procedures, imaging, meds
 - functions related inpatient/outpatient account process
 - interactions with country specific insurance processing (exporting of records)
 
@@ -60,5 +60,5 @@ For the record, this document doesn't qualify as a persona description. No one t
 ## IT Contractor (software admin)
 - needs to be able to install and admin the software
 
-## CURE HQ executive
+## Hospital network executive
 - needs to view hospital dashboard
