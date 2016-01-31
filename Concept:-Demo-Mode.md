@@ -1,5 +1,6 @@
 # Overview
-The idea here is to make use of the offline-first nature of the architecture for a few distinct but related purposes
+The idea here is to make use of the offline-first nature of the architecture for a few distinct but related purposes, list below. Demo Mode is part of the larger architectural concept around Onboarding for both [customers](Onboarding) and [contributors](8-Hour Contributor).
+
 ## Purpose 1: "Trialing" on HospitalRun
 Traditional SAAS offering have infrastructure overhead to support trails of a system. However, the offline-first architecture allows us to offer a demo mode of the system that allows potential "customers" to test the functionality using only offline storage. 
 ## Purpose 2: Training on HospitalRun
