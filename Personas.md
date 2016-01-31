@@ -55,7 +55,10 @@ For the record, this document doesn't qualify as a persona description. No one t
 - reporting capabilities (an overview of everything)
 
 ## Inventory Manager
-- needs to track all inventory (consumables and hard assets)
+- needs to track inventory across functions and departments (consumables)
+
+## Quality Officer
+- needs to administer incident reports and "360" the evaluation of quality events in an effort to make the facility safer, more secure, and effective
 
 ## IT Contractor (software admin)
 - needs to be able to install and admin the software
