@@ -32,11 +32,34 @@ Standard is selected by identifier (URL pattern or HTTP variable) and returns a 
 Show a list of coding standards as provided by the REST service above, with actions next to each standard. 
 * Name of standard (ex. ICD-10 US, ICD-10 WHO)
 * Revision / revision date
-* Actions
-** Install (if not installed already)
-** Update (if a newer revision has been published)
+* Actions: Install (if not installed already), Update (if a newer revision has been published)
+
+## Administration > Medical Coding > Reports
+Reports screen that allows multiple reports to be run
+
+### Administration > Medical Coding > Reports: Distribution Report
+Select a coding standard from a dropdown of the installed coding standard and tabulate the results of number of times a given code has been used, ordered by the most commonly used codes.
+### Administration > Medical Coding > Reports: Exception Report
+Select a coding standard from a dropdown of the installed coding standard and list the objects that are not coded properly with links directly into the edit screen for each object to set the appropriate medical code.
 
 # New, separate object attributes for tracking diagnosis on a patient and visit
 The system should take advantage of the extensible nature of our ORM database to include new attributes on patients and visits for each coding standard. So rather then having a primary and secondary diagnosis code tracked, those variables would become computed properties that support backwards compatibility and abstracts the coding standard from the business questions, "What is this patient's primary diagnosis?" or "What is this patient's secondary diagnosis?" This would involve the ability for each coding standard to define their attributes on a Patient and Visit object. 
 
 It would also (eventually) involve supporting the automatic mapping of one coding standard to another, should I system change it's configuration to use a new coding standard. However, this second concept is not currently a requirement.
+
+# Updated medical coding control
+Building off the work of the [ICD10 type ahead](https://github.com/HospitalRun/hospitalrun-frontend/blob/master/app/components/icd10-typeahead.js), build an updated (potentially generalized) medical control that given an coding standard as an input, (optionally) a currently selected code(s). 
+
+The control should be a hybrid of a select box and a typeahead, that follows the follow priority of content.
+1. Most common used codes in the given coding standard for the user
+2. Most commonly used codes in the given coding standard for a HospitalRun installation
+3. Access to the entire coding standard for searching and assignment
+
+# Tracking selected codes for a given coding standard
+On each selection of a code for a given coding standard, that selection should be stored in two different lists: 
+1. A queue of the most recently unique codes for a given coding standard for a HospitalRun installation.
+2. A queue of the most recently unique codes for a given coding standard for a given user.
+
+The purpose of both of those lists is multi-faceted.
+* Creating the usability experience specified in the above control.
+* Capturing a basis for global trending data in HospitalRun across all instances, useful for both product development and research.
