@@ -3,7 +3,8 @@ Make your free account with Cloud9 [here](https://c9.io/web/sign-up/free). I fou
 
 ### Setup your workspace
 1. Name and describe your new workspace
-1. Clone HospitalRun (<https://github.com/HospitalRun/hospitalrun-frontend.git>) from the **Clone from Git** field
+1. Fork HospitalRun to your own repository in GitHub or elsewhere
+1. Clone HospitalRun from your own repository using the **Clone from Git** field
 1. Select **Node.js** from the **Choose a template** field to finish setting up your workspace  
 
 ![Screenshot of Cloud9 Setup Page](http://i.imgur.com/nmKhc22.png)
@@ -30,13 +31,13 @@ npm install -g phantomjs-prebuilt
 ```
 
 ### Config CouchDB for HospitalRun testing
-Make sure CouchDB is running (see below), then run the following script from `~/workspace`: `./script/initcouch.db`. When the script terminates, run `cp ./server/config-example.js ./server/config.js`
+Make sure CouchDB is running (see below), then run the following script from `~/workspace`: `./script/initcouch.sh`. When the script terminates, run `cp ./server/config-example.js ./server/config.js`
 
 ### Run CouchDB
 To run CouchDB, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
 
 ### Start Ember app
-The easiest way to start the Ember app is to run `npm start` from the root of your workspace. If this fails to work, check the error log that prints out. `ember s` or `ember serve` is another way to start the localhost server with HospitalRun. 
+The easiest way to start the Ember app is to run `npm start` from the root of your workspace. If this fails to work, check the error log that prints out. `ember s` (or `ember serve`) is another way to start the HospitalRun localhost server. 
 
 ### Update dependencies
 Each time you work on this project, you're probably going to want to update your fork from HospitalRun's master. To do this, you need to set up [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend.git) as the upstream repository to your personal origin repo. Use [this guide](https://help.github.com/articles/working-with-forks/) from [GitHub](https://github.com) for help on using forks correctly.  
