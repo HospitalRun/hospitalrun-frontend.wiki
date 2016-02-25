@@ -1,9 +1,12 @@
 ### Create your account
+Make your free account with Cloud9 [here](https://c9.io/web/sign-up/free). I found the easiest way to make a new account is to use the GitHub Account Creation tool found at the top of the page.
 
 ### Setup your workspace
 1. Name and describe your new workspace
 1. Clone HospitalRun (<https://github.com/HospitalRun/hospitalrun-frontend.git>) from the **Clone from Git** field
-1. Select **Node.js** from the **Choose a template** field to finish setting up your workspace
+1. Select **Node.js** from the **Choose a template** field to finish setting up your workspace  
+
+![Screenshot of Cloud9 Setup Page](http://i.imgur.com/nmKhc22.png)
 
 ### [Setup CouchDB](https://docs.c9.io/docs/setting-up-couchdb)
 One of the awesome things about Cloud9 is that many of the dev tools you want are preinstalled, like CouchDB. All you need to do is get Couch running. Run the following commands to get CouchDB setup in Cloud9:
