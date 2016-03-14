@@ -29,4 +29,4 @@ Among the features for 1.0 are the following:
 - a component for creating customizable forms for interactions like the Social Work form
 - a demo mode for the system that allows the user to operate in a completely offline mode. This same demo mode would be available for users in production instances to support self-directed training.
 
-Version 1.0 will provide application process for facilities to join the beta group. Members of the beta group will receive free hosting of the solution and the ability to order a appliance device for installation in their facility.
+Version 1.0 will provide application process for facilities to join the beta group. Members of the beta group will receive free hosting of the solution and the ability to order an appliance device for installation in their facility.
