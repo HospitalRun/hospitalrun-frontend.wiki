@@ -1,5 +1,7 @@
 The home dashboard for HospitalRun is currently blank. Blank = unfinished and bad. The following is meant to capture the categories of data and links we should see in that dashboard.
 
+These metrics should not be computed in frontend or computed by request on the server side. Instead, this data should be stored in the couchDB and recalculated based on updates in the database.
+
 # General
 These are available to everyone
 - Total # patients (optionally linking to /patients, assuming you have access to review patient records)
