@@ -30,11 +30,11 @@ bower install
 npm install -g phantomjs-prebuilt
 ```
 
-### Config CouchDB for HospitalRun testing
-Make sure CouchDB is running (see below), then run the following script from `~/workspace`: `./script/initcouch.sh`. When the script terminates, run `cp ./server/config-example.js ./server/config.js`
-
 ### Run CouchDB
 To run CouchDB, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
+
+### Config CouchDB for HospitalRun testing
+Make sure CouchDB is running (see below), then run the following script from `~/workspace`: `./script/initcouch.sh`. When the script terminates, run `cp ./server/config-example.js ./server/config.js`
 
 ### Start Ember app
 The easiest way to start the Ember app is to run `npm start` from the root of your workspace. If this fails to work, check the error log that prints out. `ember s` (or `ember serve`) is another way to start the HospitalRun localhost server. 
