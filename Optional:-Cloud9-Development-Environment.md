@@ -42,3 +42,47 @@ The easiest way to start the Ember app is to run `npm start` from the root of yo
 ### Update dependencies
 Each time you work on this project, you're probably going to want to update your fork from HospitalRun's master. To do this, you need to set up [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend.git) as the upstream repository to your personal origin repo. Use [this guide](https://help.github.com/articles/working-with-forks/) from [GitHub](https://github.com) for help on using forks correctly.  
 For your dependencies to work properly, they will need to be updated every time the package information is changed. To update them, run `npm install` and `bower install` from the root of your workspace.
+
+### Access to Futon through Cloud 9
+Since Cloud9 only opens ports 8080, 8081, and 8082, you'll need a work around to view the GUI for CouchDB. Save the following code as `/home/ubuntu/workspace/c9-couch.js`:
+```
+var http = require('http');
+function onRequest(req,res) {
+    var postData = '';
+    req.addListener("data", function(postDataChunk) {
+        postData += postDataChunk;
+    });
+    req.addListener("end", function() {
+        makeCouchRequest(req.url, req.method, postData, function(cdata, ct) {
+            res.writeHead(200, {
+                'Content-Type': ct
+            });
+            res.end(cdata);
+        });
+    });        
+};
+function makeCouchRequest(url,method,data, cb){
+    var req = http.request({
+        host: process.env.COUCHIP || "127.0.0.1",
+        port: process.env.COUCHPORT || 5984,
+        path: url,
+        method: method
+    },function(response){
+        var str='';
+        response.on('data', function(chunk){
+            str += chunk;
+        });
+        response.on('end', function(){
+            cb(str,response.headers['content-type']);
+        });
+        
+    });
+    req.write(data);
+    req.end();
+};
+var server = http.createServer(onRequest); console.log('c9couch server created'); server.listen(process.env.PORT || 3000, process.env.IP || "0.0.0.0", function(){
+  var addr = server.address();
+  console.log("c9couch server listening at", addr.address + ":" + addr.port);
+});
+```
+To access this webpage, make sure couchdb is running (see above) and run `node c9-couch.js`. Then navigate to the page by going to https://<project>-<username>.c9users.io/_utils/ but do not forget to end the address with a slash!
