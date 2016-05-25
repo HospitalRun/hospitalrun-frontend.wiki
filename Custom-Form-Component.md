@@ -93,3 +93,6 @@ Here is a sample form definition.
   ]
 }
 ```
+
+It is intended that these custom forms are stored in the database using the "custom" data model and keyed as follows:
+'custom_form_'+`unique name`, eg `custom_form_social` stored to the custom model.
