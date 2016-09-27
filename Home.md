@@ -1,3 +1,3 @@
 Welcome to the hospitalrun-frontend wiki!
 
-[OPD Requirements](https://docs.google.com/document/d/1EPAf1u-2Yn87W2vC9Sl4nNXjF_6OaDpOehhJdbZMGtw/edit)
+[Out Patient Department (OPD) Requirements](https://docs.google.com/document/d/1VPPLBESA8LUxL0yHdbIEKs6KnYnPSUX9LRHxCdhPRYw/edit?usp=sharing)
