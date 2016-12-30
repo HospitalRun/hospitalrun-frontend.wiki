@@ -1,3 +1,3 @@
 Welcome to the hospitalrun-frontend wiki!
 
-[Out Patient Department (OPD) Requirements](https://docs.google.com/document/d/1VPPLBESA8LUxL0yHdbIEKs6KnYnPSUX9LRHxCdhPRYw/edit?usp=sharing)
+NOTE:  A set of requirements docuements for v1.0 are now available in the planning repo.   Moving forward, the intent is to NO longer use the wiki for requirements.   
