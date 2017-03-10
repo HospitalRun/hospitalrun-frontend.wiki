@@ -1,3 +1,4 @@
+THIS FEATURE HAS BEEN DEPRECATED IN FAVOR OF THE CUSTOM FORMS FEATURE IN HOSPITALRUN
 One of the features needed for HospitalRun is a way to create and use custom forms in different parts of the application.  As a first step, a component, _custom-form_, has been created.
 
 Usage:
