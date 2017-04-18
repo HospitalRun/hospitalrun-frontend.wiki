@@ -16,6 +16,14 @@ sudo mkdir -p /var/run/couchdb
 sudo chown couchdb:couchdb /var/run/couchdb 
 ```
 
+### Upgrade to node.js v6
+If `node --version` doesn't give you version 6, you should [upgrade it](https://community.c9.io/t/how-to-update-node-js/1273/2) and make it the default. Run these commands:
+```
+nvm install 6
+nvm use 6
+nvm alias default 6
+```
+
 ### Install Packages and Dependencies
 From `~/workspace`, run the following commands to update and install additional software:
 ```
