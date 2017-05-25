@@ -9,43 +9,18 @@ Make your free account with Cloud9 [here](https://c9.io/web/sign-up/free). I fou
 
 ![Screenshot of Cloud9 Setup Page](http://i.imgur.com/nmKhc22.png)
 
-### [Setup CouchDB](https://docs.c9.io/docs/setting-up-couchdb)
-One of the awesome things about Cloud9 is that many of the dev tools you want are preinstalled, like CouchDB. All you need to do is get Couch running. Run the following commands to get CouchDB setup in Cloud9:
-```
-sudo mkdir -p /var/run/couchdb
-sudo chown couchdb:couchdb /var/run/couchdb 
-```
+### Run the setup script
+Open up a terminal in your cloud9 workspace. Make sure you are in the default directory (~/workspace). Next, source the cloud9 setup script by running:
+`source ./script/setupcloud9`
+Because of how nvm works in the cloud9 workspace, the script must be sourced. The script will setup nodejs to the correct version, install all the dependencies, setup couchdb and run the tests. The process takes about 25 minutes to run. But when you are finished, the project will be ready to run. The application should be accessable now at `https://hospitalrun-frontend-[YOUR-C9-USERNAME].c9users.io`
 
-### Upgrade to node.js v6
-If `node --version` doesn't give you version 6, you should [upgrade it](https://community.c9.io/t/how-to-update-node-js/1273/2) and make it the default. Run these commands:
-```
-nvm install 6
-nvm use 6
-nvm alias default 6
-```
+If your application fails to load or respond to login, verify that the url has been made public. From the IDE click the share button in the top right corner. Check the boxes to make 'Application' and 'Files' public.
 
-### Install Packages and Dependencies
-From `~/workspace`, run the following commands to update and install additional software:
-```
-npm install -g npm               #optional
-npm cache clean -f               #optional
-npm install -g n                 #optional
-sudo n stable                    #optional
-npm install -g ember-cli@latest
-npm install -g bower
-npm install
-bower install
-npm install -g phantomjs-prebuilt
-```
-
-### Run CouchDB
-To run CouchDB, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
-
-### Config CouchDB for HospitalRun testing
-Make sure CouchDB is running (see below), then run the following script from `~/workspace`: `./script/initcouch.sh`. When the script terminates, run `cp ./server/config-example.js ./server/config.js`
+### Running CouchDB
+The setup script will start CouchDB automatically. However if you need to run CouchDB in the future, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
 
 ### Start Ember app
-The easiest way to start the Ember app is to run `npm start` from the root of your workspace. If this fails to work, check the error log that prints out. `ember s` (or `ember serve`) is another way to start the HospitalRun localhost server. If you use `ember serve`, you can use the `--live-reload-port` switch to configure the live reload port to one of the ports Cloud9 opens up for you (for example, 8081), so changes you make in your app will automatically show in open browser windows.
+To start the ember app run `ember serve --live-reload-port 8082`. This will start the hospitalrun application on the default preview port 8080 with the live reload server running on port 8082.
 
 If your application fails to load or respond to login, verify that the url has been made public. From the IDE click the share button in the top right corner. Check the boxes to make 'Application' and 'Files' public.
 
