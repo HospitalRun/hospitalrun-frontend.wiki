@@ -12,17 +12,18 @@ Make your free account with Cloud9 [here](https://c9.io/web/sign-up/free). I fou
 ### Run the setup script
 Open up a terminal in your cloud9 workspace. Make sure you are in the default directory (~/workspace). Next, source the cloud9 setup script by running:
 `source ./script/setupcloud9`
-Because of how nvm works in the cloud9 workspace, the script must be sourced. The script will setup nodejs to the correct version, install all the dependencies, setup couchdb and run the tests. The process takes about 25 minutes to run. But when you are finished, the project will be ready to run. The application should be accessable now at `https://hospitalrun-frontend-[YOUR-C9-USERNAME].c9users.io`
-
-If your application fails to load or respond to login, verify that the url has been made public. From the IDE click the share button in the top right corner. Check the boxes to make 'Application' and 'Files' public.
-
-### Running CouchDB
-The setup script will start CouchDB automatically. However if you need to run CouchDB in the future, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
+Because of how nvm works in the cloud9 workspace, the script must be sourced. The script will setup nodejs to the correct version, install all the dependencies, setup couchdb and run the tests. The process takes about 25 minutes to run. When you are finished, the project will be ready to run. 
 
 ### Start Ember app
 To start the ember app run `ember serve --live-reload-port 8082`. This will start the hospitalrun application on the default preview port 8080 with the live reload server running on port 8082.
 
+The application should be accessible now at `https://hospitalrun-frontend-[YOUR-C9-USERNAME].c9users.io`
+
 If your application fails to load or respond to login, verify that the url has been made public. From the IDE click the share button in the top right corner. Check the boxes to make 'Application' and 'Files' public.
+
+
+### Running CouchDB
+The setup script will start CouchDB automatically. However if you need to run CouchDB in the future, use the following command: `sudo su couchdb -c /usr/bin/couchdb`. To test if CouchDB is running, run `curl http://127.0.0.1:5984`. Use the sudo command every time you launch CouchDB, or the Ember app will fail to load.
 
 ### Update dependencies
 Each time you work on this project, you're probably going to want to update your fork from HospitalRun's master. To do this, you need to set up [HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend.git) as the upstream repository to your personal origin repo. Use [this guide](https://help.github.com/articles/working-with-forks/) from [GitHub](https://github.com) for help on using forks correctly.  
