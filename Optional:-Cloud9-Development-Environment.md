@@ -9,10 +9,19 @@ Make your free account with Cloud9 [here](https://c9.io/web/sign-up/free). I fou
 
 ![Screenshot of Cloud9 Setup Page](http://i.imgur.com/nmKhc22.png)
 
+### Increase Cloud9 diskpace & memory
+As Hospital Run is a growing project, the default 2gb diskspace of cloud9 workspaces won't be enough soon. You can increase diskpace up to 4gb and memory up to 1gb and still be in the free tier. This way you will decrease the execution time of the scripts described in the next steps
+
+![Screenshot of Cloud9 Workspace](https://i.imgur.com/kxnrrgy.jpg)
+
 ### Run the setup script
 Open up a terminal in your cloud9 workspace. Make sure you are in the default directory (~/workspace). Next, source the cloud9 setup script by running:
 `source ./script/setupcloud9`
 Because of how nvm works in the cloud9 workspace, the script must be sourced. The script will setup nodejs to the correct version, install all the dependencies, setup couchdb and run the tests. The process takes about 25 minutes to run. When you are finished, the project will be ready to run. 
+
+### Run the init script
+Alternatively if you want to run just the basics so as to setup Hospital Run in cloud9, open up a terminal and source the cloud9 init script by running:
+`source ./script/initcloud9`. The script recongifures couchdb to run in the background and automates the steps described in the main installation guide. The process takes about 25 minutes to run. When you are finished, the project will be ready to run.
 
 ### Start Ember app
 To start the ember app run `ember serve --live-reload-port 8082`. This will start the hospitalrun application on the default preview port 8080 with the live reload server running on port 8082.
