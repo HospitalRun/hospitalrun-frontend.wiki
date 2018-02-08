@@ -27,5 +27,5 @@ Offline-only system that includes, editable, pre-loaded demo data in an offline 
 This is a temporary state of the application that is initiated from Demo Mode when a production system is not already associated to it. Trial Mode is initiated through an in-app setup process that creates an (essentially) empty production database that is itself completely offline and awaiting the connection to a production system. Users may setup their own data in this system while they await approval / access to a production instance. Once the production instance is initiated, the data from a Trial can be conditionally synced to the production system. 
 
 The greatest difference between trial and production is that a truly deployed HospitalRun system is defined as one that has a (presumably cloud) production server backing it.
-##Production Mode
+## Production Mode
 A Production system is defined as an instance of HospitalRun that exists on the managed (cloud) infrastructure of HospitalRun and is attached to one or many web clients. A production system has a server-based production database and is being actively supported by the HospitalRun project.
